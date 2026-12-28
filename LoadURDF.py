@@ -22,3 +22,12 @@ def fk(q5):
 print(fk([0, 0, 0, 0, 0]))
 print(fk([0.5, 0.5, 0.5, 0.5, 0.5]))
 print(fk([1, 1, 1, 1, 1]))
+
+
+target = [0.25, 0.0, 0.15]
+
+sol = chain.inverse_kinematics(target, initial_position=[0] * len(chain.joints))
+back = chain.forward_kinematics(sol)[:3, 3]
+print("Target:", target)
+print("Solution:", sol[1:6])
+print("Back:", back)
