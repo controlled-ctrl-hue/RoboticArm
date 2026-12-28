@@ -56,7 +56,6 @@ class RealArm(Arm):
                 positions.append(pos * 360.0 / 4096.0)
             else: print(f"Error reading joint {i + 1}: comm_result={comm_result}, error={error}")
         return positions
-            
 
     def send_targets(self, q: list[float]):
         for i in range(MAX_JOINTS):

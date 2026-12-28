@@ -1,7 +1,7 @@
 from arm import FakeArm
 from policy import scripted_policy, run
 
-def steps_to_reach(gain, max_delta = 0.05, tol = 0.01, max_steps = 2000):
+def steps_to_reach(gain, max_delta = 0.0005, tol = 0.01, max_steps = 2000):
     arm = FakeArm()
     target_q = [0.5] * 6
     for step in range(max_steps):
