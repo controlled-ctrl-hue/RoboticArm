@@ -31,3 +31,5 @@ back = chain.forward_kinematics(sol)[:3, 3]
 print("Target:", target)
 print("Solution:", sol[1:6])
 print("Back:", back)
+
+
